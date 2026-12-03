@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NHGIS data files
+nhgis*/
+nhgis*.zip
+
+# macOS files
+.DS_Store
