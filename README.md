@@ -68,3 +68,35 @@ The results suggest that population and homeownership rates before the hurricane
 Population recovery was likely influenced by other factors that were not accounted for in the models, such as income, race, education, and the extent of hurricane-related damage. Additionally, population changes between 2000 and 2010 may include changes that were not directly related to Hurricane Katrina.
 
 Future work could incorporate additional socioeconomic variables and measures of hurricane exposure to examine whether these improve model performance.
+
+## Data Access
+
+The data used in this project was obtained from IPUMS NHGIS (National Historical Geographic Information System).
+
+The data can be accessed at https://www.nhgis.org/ by creating a free account.
+
+The original analysis used two NHGIS data extracts containing census tract-level population, race, and housing data:
+
+- `nhgis0007_csv.zip`
+- `nhgis0014_csv.zip`
+
+The analysis uses geographically standardized time-series data based on 2010 census tract boundaries, along with additional census data from 2000.
+
+The original data files are not included in this repository. NHGIS assigns extract-specific filenames, so newly downloaded extracts may require changes to the file paths in the notebook.
+
+## Running the Notebook
+
+The original analysis was conducted using Python 3.12.13.
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Place both NHGIS ZIP files in the same directory as `population_recovery_prediction.ipynb`. The notebook automatically extracts the files during the data loading process. Open the notebook in Jupyter Notebook and execute the cells sequentially.
+
+## Research Paper
+
+The full methodology, experimental results, figures, and discussion are available in the repo. 
+
